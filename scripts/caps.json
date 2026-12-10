@@ -84,7 +84,7 @@
    "measure": "measure_cli_bytes: bytes of scripts/temper"
   },
   "readme_lines": {
-   "now": 65,
+   "now": 68,
    "final": 80,
    "measure": "measure_readme_lines: lines of the product's README.md, in the root"
   },
