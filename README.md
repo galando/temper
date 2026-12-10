@@ -1,5 +1,8 @@
 # Temper
 
+> **This repository is archived and no longer maintained.** Temper continues as a separate project at
+> [bookingcom/temper](https://github.com/bookingcom/temper). New work, issues and releases happen there.
+
 **Claude cannot write code before you approve the intent.**
 
 A Claude Code plugin that runs AI written code through gates. You approve once before any code is written and once
